@@ -1,2 +1,2 @@
-0.127
-New Merchant Types
+0.128
+New Merchant Types, Event Effects, and Balancing
