@@ -1,2 +1,2 @@
-0.125
-Small balance changes, bug fixes, UI improvements
+0.126
+Your progress is now much safer from crashes and damaged saves
