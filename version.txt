@@ -1,2 +1,2 @@
-0.126
-Your progress is now much safer from crashes and damaged saves
+0.127
+New Merchant Types
