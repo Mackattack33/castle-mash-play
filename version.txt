@@ -1,2 +1,2 @@
-0.128
-New Merchant Types, Event Effects, and Balancing
+0.129
+Tap outside a menu to close it, clearer text, fairer ore drops, and bug fixes
