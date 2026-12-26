@@ -1,2 +1,2 @@
-0.129
-Tap outside a menu to close it, clearer text, fairer ore drops, and bug fixes
+0.130
+balance changes, UI updates
