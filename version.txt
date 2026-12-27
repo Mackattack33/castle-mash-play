@@ -1,2 +1,2 @@
-0.130
-balance changes, UI updates
+0.131
+Small art update: leaderboard icons, Charter icon updates, new Witchpot art, new UI arrows, and cleaner backgrounds
