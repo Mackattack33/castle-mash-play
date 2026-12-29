@@ -1,2 +1,2 @@
-0.134
-Easier on your battery: the game rests when nothing is happening, and your screen can go to sleep
+0.135
+Back up your save
