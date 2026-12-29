@@ -1,2 +1,2 @@
-0.131
-Small art update: leaderboard icons, Charter icon updates, new Witchpot art, new UI arrows, and cleaner backgrounds
+0.132
+Balance update: danger ramps up in long runs, and Act 2 has fewer but tougher enemies. Better quick merges and bug fixes
