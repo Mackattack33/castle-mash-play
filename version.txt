@@ -1,2 +1,2 @@
-0.135
-Back up your save
+0.136
+Tabs in Settings, quicker bug reports, trophy names, and fixes for the Tutorial and Charters
