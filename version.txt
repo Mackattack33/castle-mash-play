@@ -1,2 +1,2 @@
-0.132
-Balance update: danger ramps up in long runs, and Act 2 has fewer but tougher enemies. Better quick merges and bug fixes
+0.133
+The danger bar fills 3 times, your Crown shows up top, and Tier 5 Geodes and Ironwood boost the Kingdom
