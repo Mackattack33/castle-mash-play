@@ -1,2 +1,2 @@
-0.133
-The danger bar fills 3 times, your Crown shows up top, and Tier 5 Geodes and Ironwood boost the Kingdom
+0.134
+Easier on your battery: the game rests when nothing is happening, and your screen can go to sleep
