@@ -1,2 +1,2 @@
-0.136
-Tabs in Settings, quicker bug reports, trophy names, and fixes for the Tutorial and Charters
+0.137
+Behind-the-scenes update for the computer version. Nothing new to see on phones this time
