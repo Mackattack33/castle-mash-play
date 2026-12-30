@@ -1,2 +1,2 @@
-0.137
-Behind-the-scenes update for the computer version. Nothing new to see on phones this time
+0.138
+Fed visitors stay longer, and see who an enemy is after
