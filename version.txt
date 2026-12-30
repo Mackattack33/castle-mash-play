@@ -1,2 +1,2 @@
-0.138
-Fed visitors stay longer, and see who an enemy is after
+0.139
+Badges and Mastery are quicker to fill
